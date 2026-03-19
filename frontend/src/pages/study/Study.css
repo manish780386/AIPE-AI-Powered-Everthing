@@ -1,0 +1,33 @@
+.study-header { display: flex; flex-direction: column; gap: 0; }
+.study-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+
+.week-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.week-tab {
+  padding: 7px 14px; border-radius: var(--r-pill);
+  font-size: 12px; font-weight: 500;
+  color: var(--t2); border: 1px solid var(--b1);
+  background: var(--bg3); cursor: pointer;
+  transition: all var(--t-fast);
+}
+.week-tab:hover { border-color: var(--b3); color: var(--t1); }
+.week-tab--active { background: var(--teal-bg); color: var(--teal-l); border-color: rgba(62,207,202,0.3); }
+
+.day-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+.day-card {
+  background: var(--bg3);
+  border: 1px solid var(--b1);
+  border-radius: var(--r-md);
+  padding: 12px;
+  display: flex; flex-direction: column; gap: 6px;
+  transition: border-color var(--t-fast);
+}
+.day-card:hover { border-color: var(--b3); }
+.day-card__label  { font-size: 12px; font-weight: 600; color: var(--t1); }
+.day-card__topics { display: flex; flex-wrap: wrap; gap: 4px; }
+.day-card__tasks  { display: flex; flex-direction: column; gap: 3px; margin-top: 2px; }
+.day-card__task   { font-size: 11px; color: var(--t2); line-height: 1.4; }
+.day-card__btn    { margin-top: 8px; font-size: 11px; padding: 5px 10px; width: 100%; }

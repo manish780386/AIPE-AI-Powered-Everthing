@@ -1,0 +1,68 @@
+.interview-panel { display: flex; flex-direction: column; gap: 0; height: 72vh; min-height: 480px; padding: 0; overflow: hidden; }
+
+.interview-panel__header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--b1);
+  flex-shrink: 0;
+}
+
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-input-wrap {
+  display: flex;
+  gap: 10px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--b1);
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+.chat-input {
+  flex: 1;
+  background: var(--bg3);
+  border: 1px solid var(--b2);
+  border-radius: var(--r-md);
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--t1);
+  resize: none;
+  outline: none;
+  font-family: var(--font-body);
+  transition: border-color var(--t-fast);
+  line-height: 1.5;
+}
+.chat-input:focus { border-color: rgba(124,111,247,0.4); }
+
+/* Typing dots */
+.typing-dots { display: flex; gap: 4px; align-items: center; height: 18px; }
+.typing-dots span {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--t2);
+  animation: bounce 1.2s ease-in-out infinite;
+}
+.typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+.typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes bounce {
+  0%,80%,100% { transform: translateY(0); }
+  40%         { transform: translateY(-6px); }
+}
+
+/* Report */
+.interview-report {
+  padding: 16px 20px;
+  border-top: 1px solid var(--b1);
+  display: flex; flex-direction: column; gap: 10px;
+  flex-shrink: 0; overflow-y: auto; max-height: 220px;
+}
+.interview-report h4 { font-size: 14px; font-weight: 700; }
+.interview-report p  { font-size: 13px; color: var(--t2); line-height: 1.6; }
+.interview-report ul { padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
+.interview-report li { font-size: 13px; color: var(--t2); }
